@@ -1,10 +1,5 @@
 #🎨 Theme Switcher
-
-
-
-
-
-
+![GitHub repo size](https://img.shields.io/github/repo-size/mohamedDev6/Theme-Switcher) ![GitHub last commit](https://img.shields.io/github/last-commit/mohamedDev6/Theme-Switcher) ![GitHub language count](https://img.shields.io/github/languages/count/mohamedDev6/Theme-Switcher) ![GitHub top language](https://img.shields.io/github/languages/top/mohamedDev6/Theme-Switcher)
 
 ---
 
